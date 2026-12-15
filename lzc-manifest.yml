@@ -9,8 +9,8 @@ application:
       backend: http://mitra:3000/
 services:
   mitra:
-    # upstream: ghcr.io/a11delavar/mitra:latest@sha256:073a848c05ddc5d63a82ac06efdb0f963b9f5631c7012e1a0d3013f8e8c1f1a6
-    image: ghcr.nju.edu.cn/a11delavar/mitra:latest@sha256:073a848c05ddc5d63a82ac06efdb0f963b9f5631c7012e1a0d3013f8e8c1f1a6
+    # upstream: ghcr.io/a11delavar/mitra:latest@sha256:f5165dca875cb42408a6572019b6ccf3a61b86b3368e504c50ce108e82357b41
+    image: ghcr.nju.edu.cn/a11delavar/mitra:latest@sha256:f5165dca875cb42408a6572019b6ccf3a61b86b3368e504c50ce108e82357b41
     environment:
       - TZ=Asia/Shanghai
     binds:
